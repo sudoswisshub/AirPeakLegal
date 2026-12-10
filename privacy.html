@@ -81,6 +81,8 @@
           <li><strong>Location Data:</strong> When enabled, your device’s GPS coordinates are used exclusively on your device to pinpoint the nearest MeteoSwiss pollen monitoring station and NABEL air quality monitoring station. Coordinates are not sent to any central AirPeak server.</li>
           <li><strong>Allergy & Trigger Profile:</strong> Selected pollen allergens (e.g. Birch, Grass, Alder, Hazel), personal sensitivity level, and custom score weightings are stored in local iOS storage (<code>UserDefaults</code> / <code>SwiftData</code>).</li>
           <li><strong>Symptom Diary & Health Logs:</strong> Logged symptom severity ratings, notes, and medication usage stay on your device or in your personal private iCloud backup if enabled.</li>
+          <li><strong>Free-period start date:</strong> The date you first opened AirPeak is stored in the iOS Keychain on this device only. It is used solely to work out when the free period ends, is never sent anywhere, and is not synced to other devices. Unlike other app data, it remains on the device if you delete the app, so that reinstalling does not restart the free period.</li>
+          <li><strong>Subscription status:</strong> If you subscribe to AirPeak Pro, the purchase is processed by Apple. AirPeak checks on your device, through Apple’s StoreKit, whether your subscription is active. We never receive your payment details, and we do not receive your name or Apple Account from your purchase.</li>
         </ul>
       </div>
 
@@ -98,9 +100,9 @@
           <li><strong>MeteoSwiss STAC API:</strong> Hourly automatic pollen counts.</li>
           <li><strong>FOEN / BAFU NABEL:</strong> Official air quality measurements (Ozone, NO₂, PM10, PM2.5).</li>
           <li><strong>Swisstopo API:</strong> Elevation mapping for relief and station profiling.</li>
-          <li><strong>SBB Timetable API:</strong> Deep linking for public transport relief planning.</li>
+          <li><strong>SBB timetable links:</strong> When you tap a public transport link, the SBB website opens in your browser. AirPeak does not call an SBB API and does not send it any data.</li>
         </ul>
-        <p>Requests to these public APIs contain standard network HTTP requests but carry no personal profile, identity token, or user health data.</p>
+        <p>Requests to these public services carry no personal profile, identity token, location coordinates or health data. Like any internet request, they reveal your device’s IP address to the operator of the service, which processes it under its own privacy terms. AirPeak is an independent app and is not affiliated with or endorsed by MeteoSwiss, FOEN, swisstopo or SBB.</p>
       </div>
 
       <div class="section-block">
@@ -123,7 +125,14 @@
           </svg>
           5. Data Ownership, Export & Deletion
         </h2>
-        <p>You maintain 100% control over your data. Through the app’s <em>Settings &gt; Data Export</em> screen, you can export your symptom log history to JSON/CSV at any time or clear stored app data instantly. Uninstalling the app completely removes all locally stored data.</p>
+        <p>Your data is under your control. Through the app’s <em>Data Export</em> screen you can export your symptom log as CSV or a full archive as JSON at any time, and you can delete individual entries in the app. Deleting the app removes the data it stores on your device, except the free-period start date kept in the Keychain (see section 2); copies in your own device or iCloud backups are managed by you through iOS Settings.</p>
+      </div>
+
+      <div class="section-block">
+        <h2>Your Rights, Children & Changes</h2>
+        <p>Because AirPeak keeps your personal data on your device, we do not hold a copy that we could disclose, correct or delete. If you contact us by email, we use your message and address only to reply, and you can ask us to delete that correspondence at any time. You may also have rights under the Swiss Federal Act on Data Protection (FADP) and, where applicable, the EU GDPR, including the right to complain to the Swiss Federal Data Protection and Information Commissioner (FDPIC) or your local supervisory authority.</p>
+        <p>AirPeak is not directed at children under 13 and does not knowingly collect data from them.</p>
+        <p>We will update this page if our practices change. Last updated: 10 December 2026.</p>
       </div>
 
       <div class="section-block">
@@ -138,7 +147,8 @@
 
         <div class="contact-card">
           <div class="contact-info">
-            <h3>Privacy Support Contact</h3>
+            <h3>Data controller &amp; privacy contact</h3>
+            <p>Alice Turcanu, developer of AirPeak Switzerland</p>
             <p>Email: <strong>alice.turcanu91@gmail.com</strong></p>
           </div>
           <a href="mailto:alice.turcanu91@gmail.com?subject=AirPeak%20Switzerland%20Privacy%20Inquiry" class="contact-btn">
